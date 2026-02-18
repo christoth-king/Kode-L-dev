@@ -1,4 +1,4 @@
-# KoDe-L Dev 
+# KoDe-L Dev 🌐
 
 Site web vitrine d’une agence digitale spécialisée dans la création de sites web modernes et le design infographique.
 
